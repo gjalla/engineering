@@ -12,7 +12,9 @@ npx skills add gjalla/engineering
 npx skills add gjalla/engineering --list
 ```
 
-Then tell your agent **"set up gjalla"**. The `gjalla-onboard` skill installs the CLI, walks you through one browser sign-in, backfills your last week of agent sessions, and reports what your coding-agent spend bought by task type. Alternatively start from the CLI with `uvx gjalla setup`, which installs these skills for you.
+Running `gjalla setup` in a terminal, inside a repo, also installs these skills there.
+
+To record agent sessions in gjalla, use the [gjalla plugin](https://github.com/gjalla/gjalla-plugin).
 
 Each skill is a `SKILL.md` your coding agent loads on demand. Works with Claude Code, Cursor, Codex, and the other agents supported by [`npx skills`](https://github.com/vercel-labs/skills).
 
