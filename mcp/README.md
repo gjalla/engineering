@@ -10,7 +10,17 @@ This surfaces gjalla's remote MCP server. Point your MCP client at:
 https://gjalla.io/mcp/stream
 ```
 
-Auth: Bearer token via the `Authorization` header. Generate an API key at https://gjalla.io/account/api-keys.
+**Sign in with your browser (recommended).** Add the URL with no headers, and your client opens a gjalla sign-in page. In Claude Code:
+
+```bash
+claude mcp add --transport http gjalla https://gjalla.io/mcp/stream
+```
+
+Then run `/mcp` and choose gjalla to sign in.
+
+**Use an API key.** If your client can't open a browser, [create a key](https://gjalla.io/team?to=/account) and send it as `Authorization: Bearer <key>`. If your config reads the key from a variable, set that variable wherever the agent runs. Variables on your own computer aren't available in a cloud session.
+
+Connection failing? See [Key not set](https://gjalla.io/docs/mcp/#key-not-set).
 
 ## Source
 
